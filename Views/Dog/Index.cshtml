@@ -1,0 +1,18 @@
+﻿@model proyecto_programacion.Models.DogViewModel
+
+@{
+    ViewData["Title"] = "Perrito del Día";
+}
+
+<h2>Perrito del Día 🐶</h2>
+
+@if (!string.IsNullOrEmpty(Model.ImageUrl))
+{
+    <img src="@Model.ImageUrl"
+         alt="Perrito del Día"
+         style="max-width:500px; border-radius:10px;" />
+}
+else
+{
+    <p>No se pudo obtener la imagen del perrito.</p>
+}

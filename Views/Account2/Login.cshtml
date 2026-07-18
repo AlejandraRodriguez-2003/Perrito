@@ -1,0 +1,35 @@
+﻿@model proyecto_programacion.Models.LoginViewModel
+
+@{
+    ViewData["Title"] = "Login";
+}
+
+<<h2>Iniciar sesión</h2>
+
+    <div asp-validation-summary="All"></div>
+
+    <form asp-controller="Account" asp-action="Login" method="post">
+
+    <div>
+        <label>Usuario</label><br />
+        <input asp-for="Usuario" />
+        <span asp-validation-for="Usuario"></span>
+    </div>
+
+    <br />
+
+    <div>
+        <label>Contraseña</label><br />
+        <input asp-for="Password" type="password" />
+        <span asp-validation-for="Password"></span>
+    </div>
+
+    <br />
+
+    <button type="submit">Ingresar</button>
+
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

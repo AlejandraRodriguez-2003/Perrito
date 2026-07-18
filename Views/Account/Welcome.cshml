@@ -1,0 +1,27 @@
+
+@{
+    ViewData["Title"] = "Bienvenido";
+}
+
+<div style="text-align:center; margin-top:70px;">
+
+    <h1>¡Inicio de sesión exitoso!</h1>
+
+    <h3>Bienvenido al sistema</h3>
+
+    <p>El usuario fue validado correctamente desde MySQL.</p>
+
+    <br />
+
+    <a href="/Dog/Index"
+       style="display:inline-block;
+              padding:12px 22px;
+              background-color:#0d6efd;
+              color:white;
+              text-decoration:none;
+              border-radius:6px;
+              font-size:18px;">
+        Ver Perrito del Día 🐶
+    </a>
+
+</div>
